@@ -1,0 +1,8 @@
+DATA_PATH = "dataset/creditcard.csv"
+
+df = pd.read_csv(DATA_PATH)
+
+print("Data successfully loaded.")
+print(f"Dataset shape: {df.shape[0]} rows, {df.shape[1]} columns.")
+
+df.head()
